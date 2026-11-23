@@ -152,7 +152,7 @@
    */
   exports.prototype['verifyServerCertificate'] = undefined;
   /**
-   * Region of the bucket. Required for the global AWS endpoint (s3.amazonaws.com), so that requests go straight to the right region without an extra lookup. Optional for other endpoints; defaults to us-east-1. A region in the hostname (e.g. s3.eu-west-3.amazonaws.com) takes precedence over this field. 
+   * Region of the bucket. Required for the global AWS endpoint (s3.amazonaws.com), so that requests go straight to the right region without an extra lookup. Optional for other endpoints; defaults to us-east-1. A region in the hostname (e.g. s3.eu-west-3.amazonaws.com) takes precedence over this field. Must be at least 5 characters long. 
    * @member {String} region
    */
   exports.prototype['region'] = undefined;
